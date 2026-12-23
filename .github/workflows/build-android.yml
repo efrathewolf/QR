@@ -62,4 +62,4 @@ jobs:
           name: creador-qr-android-apk
           path: bin/*.apk
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 7
